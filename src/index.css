@@ -1,0 +1,56 @@
+body {
+  background: #f8f9fb;
+  font-family: Inter, system-ui, Arial, sans-serif;
+}
+.container {
+  max-width: 640px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+.add-todo {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.add-todo input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+button {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background: #fff;
+  cursor: pointer;
+}
+button:hover {
+  filter: brightness(0.98);
+}
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+.filters {
+  margin-bottom: 12px;
+}
+.filters button {
+  margin-right: 8px;
+}
+.filters .active {
+  font-weight: 700;
+  background: #eef;
+  border-color: #99f;
+}
